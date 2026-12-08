@@ -1,0 +1,6 @@
+{
+  "name": "Blush To-Do",
+  "description": "A minimal pink-themed mobile to-do planner with email sign-up, password reset, weekly calendar, and task management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
